@@ -1,4 +1,4 @@
-# Netlify still serves assets.digifiers.com until that name moves to Cloudflare Pages.
+# Former host. assets.digifiers.com moved to Cloudflare Pages on 2026-12-15; remove with the Netlify site.
 [build]
   publish = "public"
 
