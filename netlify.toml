@@ -1,3 +1,7 @@
+# Netlify still serves assets.digifiers.com until that name moves to Cloudflare Pages.
+[build]
+  publish = "public"
+
 [[headers]]
   for = "/*"
 
