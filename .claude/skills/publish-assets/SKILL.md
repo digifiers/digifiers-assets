@@ -47,5 +47,6 @@ in emails, signatures and other places that are fetched by many clients.
 
 `public/_headers` sets CORS and caching for all files; it is the only file under
 `public/` that may change, and only by a deliberate decision in this repository.
-`netlify.toml` keeps the legacy name `assets.digifiers.com` on Netlify until it
-moves to Cloudflare; it publishes the same `public/` folder.
+`assets.digifiers.com` is a legacy name for the same Pages project; use
+`assets.digifiers.be` in new references. `netlify.toml` is left from the former
+Netlify site and goes once that site is deleted.

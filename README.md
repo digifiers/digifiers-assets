@@ -3,7 +3,7 @@
 Public static files, served from Cloudflare's CDN:
 
 - `https://assets.digifiers.be/<path>` — Cloudflare Pages, deployed from `public/` on `main`.
-- `https://assets.digifiers.com/<path>` — legacy name, still on Netlify, same files.
+- `https://assets.digifiers.com/<path>` — legacy name, same Pages project (moved from Netlify on 2026-12-15).
 
 | Folder | Owner |
 |---|---|
